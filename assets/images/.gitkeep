@@ -1,0 +1,2 @@
+mkdir assets\images 2>nul
+echo Assets directory created
